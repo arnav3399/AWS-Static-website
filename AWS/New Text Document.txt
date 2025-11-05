@@ -1,0 +1,19 @@
+How to create EC2 static website
+
+1.create EC2 instance
+2. Configure security group to allow http traffic
+3.install http server             
+
+commands:-
+sudo su
+yum update -y
+yum install httpd -y
+cd /var/www/html
+
+Copy full website code to EC2 
+
+then give command 
+start httpd server
+service httpd start
+
+copy the EC2 instance IP and paste it in new browser your website is ready to view.
